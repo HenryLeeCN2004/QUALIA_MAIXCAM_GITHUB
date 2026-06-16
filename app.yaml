@@ -1,0 +1,8 @@
+id: qualia_sense_terminal
+name: QUALIA
+version: 1.0.1
+author: Henry
+icon: app.png
+desc: Real multimodal poetic sensing terminal
+files:
+  - main.py

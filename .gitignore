@@ -1,0 +1,20 @@
+# Secrets
+config.py
+.env
+*.key
+
+# MaixVision / build output
+dist/
+*.zip
+
+# Runtime files
+*.wav
+qualia_whisper.wav
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+**pycache**/
+*.pyc
